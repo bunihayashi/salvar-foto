@@ -1,0 +1,18 @@
+# Local installers / binaries
+*.exe
+*.msi
+
+# Generated images and local output folders
+Fotos/
+Fotos2/
+*.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs
+*.log
